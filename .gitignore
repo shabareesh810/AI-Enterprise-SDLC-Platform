@@ -1,0 +1,68 @@
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node.js
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+*.sqlite3-wal
+*.sqlite3-shm
+chroma_db/
+
+# Generated projects and development backups
+generated_projects/
+debug_cache/
+backups/
+*.zip
+
+# Old duplicate frontend
+/backend/frontend/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Model caches
+.cache/
+huggingface/
+
+# Obsolete source backups
+*_backup.py
+*.py.backup
+*_backup.jsx
+/backend/app/agents/functional_generator_v1.py

@@ -1,0 +1,49 @@
+Enterprise Development Standards
+
+1. Code Quality
+
+Code should be modular, readable, maintainable, and reusable.
+
+Functions and classes should have clear responsibilities.
+
+2. Error Handling
+
+Applications should implement appropriate exception handling.
+
+Errors should be logged without exposing sensitive information.
+
+3. Testing
+
+Automated tests should be created for important business logic.
+
+Unit tests should be used for individual components.
+
+Integration tests should verify interactions between components.
+
+4. Version Control
+
+All source code should be managed using Git.
+
+Development should use feature branches where appropriate.
+
+5. Code Review
+
+Pull requests should undergo code review before merging into protected branches.
+
+6. Documentation
+
+Important APIs, modules, and architectural decisions should be documented.
+
+7. Configuration
+
+Environment-specific configuration should be separated from source code.
+
+Production secrets must never be committed to Git.
+
+8. Maintainability
+
+Avoid unnecessary duplication.
+
+Use meaningful names for variables, functions, classes, and modules.
+
+Keep modules focused on specific responsibilities.

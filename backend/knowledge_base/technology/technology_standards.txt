@@ -1,0 +1,41 @@
+Enterprise Technology Standards
+
+1. Backend
+
+FastAPI is the preferred backend framework for Python-based enterprise services.
+
+Python should be used for AI, machine learning, and backend services where appropriate.
+
+2. Frontend
+
+React is the preferred framework for enterprise web applications.
+
+3. Database
+
+PostgreSQL is the preferred relational database.
+
+4. Caching
+
+Redis may be used for caching and frequently accessed data.
+
+5. Authentication
+
+JWT-based authentication should be used for API authentication where appropriate.
+
+6. API
+
+RESTful APIs should be used unless a specific requirement justifies another API style.
+
+7. Containerization
+
+Docker should be used for application containerization.
+
+8. Version Control
+
+Git and GitHub should be used for source-code version control and collaboration.
+
+9. AI Services
+
+LLM-based services should be isolated behind application service layers.
+
+API keys must never be hardcoded in source code.

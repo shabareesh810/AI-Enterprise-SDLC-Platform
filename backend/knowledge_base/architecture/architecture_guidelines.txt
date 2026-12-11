@@ -1,0 +1,45 @@
+Enterprise Architecture Guidelines
+
+1. Architecture Principles
+
+Enterprise applications should use modular, maintainable, scalable, and secure architectures.
+
+Each service or module should have a clearly defined responsibility.
+
+Components should communicate through well-defined interfaces.
+
+The architecture should separate presentation, business logic, and data access responsibilities where appropriate.
+
+2. API Design
+
+Applications should expose functionality through documented APIs.
+
+RESTful APIs should be preferred for standard enterprise application communication unless another approach is justified by specific requirements.
+
+API contracts should be clearly documented.
+
+3. Scalability
+
+Architecture should support horizontal scaling where required.
+
+Stateless services are preferred where practical.
+
+Caching can be introduced for frequently accessed data.
+
+4. Maintainability
+
+Components should be loosely coupled.
+
+Business logic should be separated from infrastructure concerns.
+
+The architecture should support independent modification and testing of modules.
+
+5. Deployment
+
+Applications should support containerized deployment.
+
+Docker should be used for application containerization.
+
+6. Observability
+
+Production systems should provide appropriate logging, monitoring, and health checks.
